@@ -1,7 +1,6 @@
 use anchor_lang::prelude::*;
 
-// IMPORTANTE: Deja el declare_id! que te generó Solana Playground por defecto.
-declare_id!("11111111111111111111111111111111"); 
+declare_id!("DZcj4uoGbtkSJdu3kDAktth1h5VrmiijdA5ao73Q4P4c");
 
 #[program]
 pub mod habit_tracker_web3 {
